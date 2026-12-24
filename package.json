@@ -1,0 +1,12 @@
+{
+  "name": "solnexus-devnet-token-verifier",
+  "version": "0.1.0",
+  "description": "Read-only verification tools for Solana Devnet tokens.",
+  "type": "module",
+  "scripts": {
+    "verify": "node src/verify-token.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
